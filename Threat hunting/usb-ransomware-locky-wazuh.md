@@ -751,4 +751,4 @@ The serial number search returned "2 hits" in a histogram that visually looked l
 
 ---
 
-*Writeup by: Moetez Bouchlaghem | SOC-Investigation-Lab*
+
