@@ -883,10 +883,4 @@ This hunt proved that principle. A single piece of threat intelligence (one mali
 
 ---
 
-*Threat Hunt conducted by: Moetez Bouchlaghem*  
-*SOC Threat Hunter | SOC-Investigation-Lab | GhnimiWael*  
-*Hunt Period: August 1-7, 2024*  
-*Hunt Status: COMPLETE*  
-*Hypothesis Status: CONFIRMED*  
-*Attack Status: BLOCKED BY INTELLIGENCE*  
-*Escalation: Detection rules created, user notified, IR informed*
+
