@@ -351,6 +351,4 @@ This investigation uncovered a sophisticated 6-stage recruitment fraud campaign 
 No systems or accounts were compromised during this investigation. All findings were documented and reported .
 ---
 
-*Report authored by **Moetez Bouchlaghem***
-*Date: 1 May 2026*
 
