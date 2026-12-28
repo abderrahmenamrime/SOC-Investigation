@@ -1030,9 +1030,7 @@ But threat intelligence, IDS signatures, hypothesis-driven hunting, and defense-
 
 The hunt revealed the truth. Now comes the hard work of cleaning up and strengthening defenses.
 
----
-
-*Threat Hunt conducted by: Moetez Bouchlaghem*  
+--- 
 *Hypothesis Status: CONFIRMED — CRITICAL BREACH DETECTED*  
 *Threat Actor: APT-CN-54 (Cambodia-attributed)*  
 *Systems Compromised: 172.16.8.5 (and others under investigation)*  
