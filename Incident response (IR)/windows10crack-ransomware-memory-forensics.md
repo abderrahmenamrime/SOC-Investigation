@@ -499,4 +499,3 @@ Key takeaways:
 
 ---
 
-*Writeup by: Moetez Bouchlaghem | SOC-Investigation-Lab*
