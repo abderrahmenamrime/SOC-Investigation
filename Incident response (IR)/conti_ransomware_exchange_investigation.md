@@ -1427,7 +1427,3 @@ PHASE 10: LONG-TERM ACCESS
 
 ---
 
-*Writeup by: Moetez Bouchlaghem*
-*SOC-Investigation-Lab | GhnimiWael*
-*Lab Source: https://tryhackme.com/room/contiransomwarehgh*
-*Investigation Date: June 20, 2026*
