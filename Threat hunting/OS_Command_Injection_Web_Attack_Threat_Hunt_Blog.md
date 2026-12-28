@@ -1017,10 +1017,3 @@ The Incident Response team now owns this incident. Their mission:
 
 ---
 
-*Threat Hunt conducted by: Moetez Bouchlaghem*  
-*System Compromised: LAB19DC (10.10.10.99)*  
-*Vulnerability: CWE-78 (OS Command Injection) in news_page.php*  
-*C2 Server: 46.88.3.4:443*  
-*Escalation: CRITICAL — Incident Response Team Engaged*  
-*Next Steps: Forensic investigation, system recovery, application patching*  
-*Timeline: Exploitation detected within hours of attack*
