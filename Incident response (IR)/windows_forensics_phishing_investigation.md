@@ -1116,5 +1116,4 @@ Key takeaways:
 
 ---
 
-*Writeup by: Moetez Bouchlaghem*
-*Lab Source: https://app.letsdefend.io/challenge/windows-forensics*
+
